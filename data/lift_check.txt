@@ -1,0 +1,3 @@
+new bond carries ('b', 'c'): involutions, nearest neighbour, fold commutes, c_j alternate 1/4,1/2, holding 1/4, K>=rho/16 on unit steps, K symmetric, h-3j in {0,1}, Ph=h, |dh|<=4, bracket 6, d=J-J(.-1), B=F-F(.-1): OK
+new bond carries ('b', 'd'): involutions, nearest neighbour, fold commutes, c_j alternate 1/4,1/2, holding 1/4, K>=rho/16 on unit steps, K symmetric, h-3j in {0,1}, Ph=h, |dh|<=4, bracket 6, d=J-J(.-1), B=F-F(.-1): OK
+new bond carries ('c', 'd'): involutions, nearest neighbour, fold commutes, c_j alternate 1/4,1/2, holding 1/4, K>=rho/16 on unit steps, K symmetric, h-3j in {0,1}, Ph=h, |dh|<=4, bracket 6, d=J-J(.-1), B=F-F(.-1): OK

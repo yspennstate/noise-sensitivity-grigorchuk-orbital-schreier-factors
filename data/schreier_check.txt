@@ -1,0 +1,14 @@
+level  1: path of 2 vertices, ends 1^n and 1^(n-1)0, bonds alternate a / two-of-bcd, ends fixed by b,c,d: OK
+level  2: path of 4 vertices, ends 1^n and 1^(n-1)0, bonds alternate a / two-of-bcd, ends fixed by b,c,d: OK
+level  3: path of 8 vertices, ends 1^n and 1^(n-1)0, bonds alternate a / two-of-bcd, ends fixed by b,c,d: OK
+level  4: path of 16 vertices, ends 1^n and 1^(n-1)0, bonds alternate a / two-of-bcd, ends fixed by b,c,d: OK
+level  5: path of 32 vertices, ends 1^n and 1^(n-1)0, bonds alternate a / two-of-bcd, ends fixed by b,c,d: OK
+level  6: path of 64 vertices, ends 1^n and 1^(n-1)0, bonds alternate a / two-of-bcd, ends fixed by b,c,d: OK
+level  7: path of 128 vertices, ends 1^n and 1^(n-1)0, bonds alternate a / two-of-bcd, ends fixed by b,c,d: OK
+level  8: path of 256 vertices, ends 1^n and 1^(n-1)0, bonds alternate a / two-of-bcd, ends fixed by b,c,d: OK
+level  9: path of 512 vertices, ends 1^n and 1^(n-1)0, bonds alternate a / two-of-bcd, ends fixed by b,c,d: OK
+level 10: path of 1024 vertices, ends 1^n and 1^(n-1)0, bonds alternate a / two-of-bcd, ends fixed by b,c,d: OK
+level 11: path of 2048 vertices, ends 1^n and 1^(n-1)0, bonds alternate a / two-of-bcd, ends fixed by b,c,d: OK
+level 12: path of 4096 vertices, ends 1^n and 1^(n-1)0, bonds alternate a / two-of-bcd, ends fixed by b,c,d: OK
+positions of u1^(n-m) independent of n (m<=8, n<=12) and fill [0,2^m): OK
+loop letters on the pair bonds (1,2),(3,4),... of the ray: dcdbdcdddcdbdcdcdcdbdcdddcdbdcdbdcdbdcdddcdbdcdcdcdbdcdddcdb

@@ -1,0 +1,31 @@
+rho=0.1	t=1	ray_tv.cpp=0.3375	tv_ray.py=0.3375	identical
+rho=0.1	t=2	ray_tv.cpp=0.4528125	tv_ray.py=0.4528125	identical
+rho=0.1	t=4	ray_tv.cpp=0.503361474609	tv_ray.py=0.503361474609	identical
+rho=0.1	t=8	ray_tv.cpp=0.454060672507	tv_ray.py=0.454060672507	identical
+rho=0.1	t=16	ray_tv.cpp=0.312863396258	tv_ray.py=0.312863396258	identical
+rho=0.1	t=32	ray_tv.cpp=0.149383622275	tv_ray.py=0.149383622275	identical
+rho=0.1	t=64	ray_tv.cpp=0.054791101972	tv_ray.py=0.054791101972	identical
+rho=0.1	t=128	ray_tv.cpp=0.0208138945354	tv_ray.py=0.0208138945354	identical
+rho=0.1	t=256	ray_tv.cpp=0.00990750869368	tv_ray.py=0.00990750869368	identical
+rho=0.1	t=384	ray_tv.cpp=0.00644726449875	tv_ray.py=0.00644726449875	identical
+rho=0.5	t=1	ray_tv.cpp=0.1875	tv_ray.py=0.1875	identical
+rho=0.5	t=2	ray_tv.cpp=0.1953125	tv_ray.py=0.1953125	identical
+rho=0.5	t=4	ray_tv.cpp=0.138488769531	tv_ray.py=0.138488769531	identical
+rho=0.5	t=8	ray_tv.cpp=0.0596874412149	tv_ray.py=0.0596874412149	identical
+rho=0.5	t=16	ray_tv.cpp=0.0262200683524	tv_ray.py=0.0262200683524	identical
+rho=0.5	t=32	ray_tv.cpp=0.0118736017052	tv_ray.py=0.0118736017052	identical
+rho=0.5	t=64	ray_tv.cpp=0.00566953763538	tv_ray.py=0.00566953763538	identical
+rho=0.5	t=128	ray_tv.cpp=0.00286899845106	tv_ray.py=0.00286899845106	identical
+rho=0.5	t=256	ray_tv.cpp=0.00146702816041	tv_ray.py=0.00146702816041	identical
+rho=0.5	t=384	ray_tv.cpp=0.000975115147047	tv_ray.py=0.000975115147047	identical
+rho=1.0	t=1	ray_tv.cpp=0	tv_ray.py=0	identical
+rho=1.0	t=2	ray_tv.cpp=0	tv_ray.py=0	identical
+rho=1.0	t=4	ray_tv.cpp=0	tv_ray.py=0	identical
+rho=1.0	t=8	ray_tv.cpp=0	tv_ray.py=0	identical
+rho=1.0	t=16	ray_tv.cpp=0	tv_ray.py=0	identical
+rho=1.0	t=32	ray_tv.cpp=4.14346144512e-17	tv_ray.py=4.33938793154e-17	both below 1e-15
+rho=1.0	t=64	ray_tv.cpp=7.2454378852e-17	tv_ray.py=8.92248349658e-17	both below 1e-15
+rho=1.0	t=128	ray_tv.cpp=2.76577490329e-16	tv_ray.py=1.99811336834e-16	both below 1e-15
+rho=1.0	t=256	ray_tv.cpp=3.77707983154e-16	tv_ray.py=8.397448701e-17	both below 1e-15
+rho=1.0	t=384	ray_tv.cpp=2.05296151658e-16	tv_ray.py=6.63183580858e-17	both below 1e-15
+identical strings: 25; both below 1e-15 (rho=1): 5
