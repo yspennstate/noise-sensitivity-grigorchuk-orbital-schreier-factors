@@ -1,5 +1,7 @@
 # Noise sensitivity of the orbital Schreier-graph factors of the simple random walk on the first Grigorchuk group
 
+Zenodo: [doi:10.5281/zenodo.24985142](https://doi.org/10.5281/zenodo.24985142) (all versions).
+
 Yitzchak Shmalo
 
 Let X_n be the simple random walk on the first Grigorchuk group G, driven by the uniform measure on its generators a,b,c,d, and let Y_n be the walk obtained by resampling each increment independently with probability rho in (0,1). For every point xi of the boundary of the binary rooted tree we prove that the joint law of (xi X_n,xi Y_n) converges in total variation to the product of its marginals. For xi in the orbit of 111 s the orbital Schreier graph is a half-line, and otherwise it is a line. This is a necessary consequence of the conjecture of Benjamini and Brieussel that G is ell^1-noise sensitive; the conjecture itself, which concerns the pair (X_n,Y_n), remains open, and the factor treated here takes at most 2n+1 values at time n. The edge labels of the half-line are not eventually periodic (a known fact), but the proof does not use the labels. The proof lifts the pair to a nearest-neighbour walk on Z^2, observes that its conditional cross covariance in a harmonic coordinate is a discrete derivative of a bounded function, and uses a Nash inequality to show that this covariance averages out on diffusive scales; a martingale central limit theorem and a local averaging argument then give convergence in total variation. Exact computations up to n=1536 are consistent with a distance of order 1/n for fixed rho.
